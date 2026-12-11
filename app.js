@@ -16,4 +16,4 @@ function mergeVerifiedReprints(){const original=catalog.find(c=>c.id==='api:OP07
 
 function ensureAcePromo(){if(!catalog.some(c=>c.ref==='ST15-005'&&/illustration box/i.test(c.name+' '+c.variant)))catalog.push({id:'supplement:ST15-005:illustration-box-5',ref:'ST15-005',name:'Portgas.D.Ace',variant:'Illustration Box Vol. 5 · Foil',img:'https://product-images.tcgplayer.com/fit-in/437x437/671735.jpg'});}
 
-function ensureP074(){if(!catalog.some(c=>c.ref==='P-074'))catalog.push({id:'supplement:P-074',ref:'P-074',name:'Portgas.D.Ace',variant:'Promo · Foil',img:'https://en.onepiece-cardgame.com/images/cardlist/card/P-074.png'});}
+function ensureP074(){if(!catalog.some(c=>c.id==='supplement:P-074'||c.id==='api:P-074'))catalog.push({id:'supplement:P-074',ref:'P-074',name:'Portgas.D.Ace',variant:'Promo · Foil',img:'https://en.onepiece-cardgame.com/images/cardlist/card/P-074.png'});}
