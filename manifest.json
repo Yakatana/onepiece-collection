@@ -1,1 +1,18 @@
-{"name":"One Piece Collection","short_name":"OP Collection","start_url":"./","display":"standalone","theme_color":"#181322","background_color":"#181322"}
+{
+  "name": "One Piece Collection",
+  "short_name": "OP Collection",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#181322",
+  "background_color": "#181322",
+  "id": "./",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
